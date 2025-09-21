@@ -1,0 +1,6 @@
+Flask==2.2.5
+Flask-SQLAlchemy==3.0.3
+pandas==2.1.2
+numpy==1.26.2
+yfinance==0.2.27
+requests==2.31.0
