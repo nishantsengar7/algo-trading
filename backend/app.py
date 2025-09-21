@@ -1,14 +1,3 @@
-"""
-app.py - Minimal Algo Trading Backend in Flask
-Features:
-- Historical data fetch via yfinance
-- Two strategies: Moving Average Crossover (SMA) and RSI
-- Backtesting engine (historical)
-- Paper trading simulator (pseudo-live using polling)
-- SQLite DB for trades & portfolio logs (SQLAlchemy)
-- REST endpoints to trigger backtest / start paper trading / view results
-"""
-
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from flask_sqlalchemy import SQLAlchemy
@@ -462,4 +451,5 @@ def api_portfolio_logs():
 # Run the app
 
 if __name__ == '__main__':
+
     app.run(port=5000, debug=True)
